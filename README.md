@@ -58,6 +58,25 @@ Where the literature is thin or inconsistent, the note says so instead of invent
 - Not a complete INCI database — it covers ingredients with a published comedogenic rating, not every cosmetic raw material.
 - Not affiliated with any skincare brand. No brand pays for a rating here, and none is excluded because of one.
 
+## Citing this dataset
+
+Campaigns, blog posts, Reddit answers and research notes are welcome to cite it. Plain text:
+
+> ClearPoreCheck. *Comedogenic Ingredients Dataset (0–5 Scale)*, version 2026.12. https://github.com/icecream100/comedogenic-ingredients
+
+BibTeX:
+
+```bibtex
+@misc{clearporecheck_comedogenic_2026,
+  title        = {Comedogenic Ingredients Dataset (0--5 Scale)},
+  author       = {{ClearPoreCheck}},
+  year         = {2026},
+  version      = {2026.12},
+  howpublished = {\url{https://github.com/icecream100/comedogenic-ingredients}},
+  note         = {261 cosmetic ingredients, MIT licensed}
+}
+```
+
 ## Contributing
 
 Corrections are welcome, especially where a rating is contested in the literature. Open an issue with the ingredient, the rating you believe is correct, and a source. Ratings change only with a citation.
