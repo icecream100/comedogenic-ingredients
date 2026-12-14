@@ -4,6 +4,8 @@ A machine-readable list of **261 cosmetic ingredients** with their comedogenic r
 
 Maintained as the rule base behind the [ClearPoreCheck Pore-Clogging Ingredients List](https://clearporecheck.com/pore-clogging-ingredients-list/) — a free, brand-independent 0–5 comedogenic checker that weights every rating by INCI position.
 
+Also published on [Kaggle](https://www.kaggle.com/datasets/alex1990s/comedogenic-ingredients-0-5-scale) and [Hugging Face](https://huggingface.co/datasets/Alex27/comedogenic-ingredients).
+
 ## Files
 
 | File | What it is |
