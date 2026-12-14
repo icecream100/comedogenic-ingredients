@@ -15,7 +15,7 @@ Isocetyl Stearate,5,Esters,,Heavy emollient ester often found in foundations and
 Isostearyl Isostearate,4,Esters,,Rich skin-conditioning ester that frequently congests oily/acne-prone skin.
 Butyl Stearate,3,Esters,,Emollient ester commonly used in lip products and creamy concealers.
 Decyl Oleate,3,Esters,,Oleic acid ester with moderate-to-high pore-clogging risk.
-Hexadecyl Alcohol,5,Fatty Alcohols,Isocetyl Alcohol,Branched fatty alcohol that behaves very differently from mild cetyl alcohol; highly comedogenic.
+Isocetyl Alcohol,5,Fatty Alcohols,Isohexadecyl Alcohol; 2-Hexyldecanol,Branched fatty alcohol that behaves very differently from mild cetyl alcohol; highly comedogenic.
 Oleyl Alcohol,4,Fatty Alcohols,,Unsaturated fatty alcohol with notable pore-clogging risk.
 Cocos Nucifera Oil,4,Plant Oils & Butters,Coconut Oil; Cocos Nucifera (Coconut) Oil; Hydrogenated Coconut Oil; Coconut Butter,Rich in lauric acid; heavily occlusive and notorious for triggering closed comedones on facial skin.
 Theobroma Cacao Seed Butter,4,Plant Oils & Butters,Cocoa Butter; Theobroma Cacao (Cocoa) Seed Butter,Dense saturated plant butter that easily clogs facial pores; better kept to body care.
@@ -64,7 +64,7 @@ Laureth-23,3,Emulsifiers & Surfactants,,Lauryl alcohol ethoxylate with moderate 
 Steareth-10,4,Emulsifiers & Surfactants,,Emulsifier scoring 4/5 in Fulton comedogenicity testing.
 Steareth-20,2,Emulsifiers & Surfactants,,Mild-to-moderate emulsifier (2/5).
 Ceteareth-20,2,Emulsifiers & Surfactants,,"Rated 2/5 alone, though historically flagged when combined with Cetearyl Alcohol in rich creams (still tolerated by many in modern CeraVe-style emulsions)."
-Cetyl Alcohol,2,Fatty Alcohols,Hexadecanol; Palmityl Alcohol,"Gentle, non-drying fatty alcohol used for barrier support (2/5). Flagged by strict brand blacklists, yet well-tolerated by most acne-prone skin unless heavily layered."
+Cetyl Alcohol,2,Fatty Alcohols,Hexadecanol; Hexadecyl Alcohol; Palmityl Alcohol,"Gentle, non-drying fatty alcohol used for barrier support (2/5). Flagged by strict brand blacklists, yet well-tolerated by most acne-prone skin unless heavily layered."
 Cetearyl Alcohol,2,Fatty Alcohols,Cetostearyl Alcohol,Gentle barrier-supporting blend of cetyl and stearyl alcohols (2/5). Well tolerated by most skin types; only severely clog-prone users need to monitor high concentrations.
 Stearyl Alcohol,2,Fatty Alcohols,Octadecanol,Mild emollient thickener (2/5); generally barrier-safe for most users.
 Behenyl Alcohol,1,Fatty Alcohols,Docosanol,Very mild fatty alcohol thickener (0-1/5).

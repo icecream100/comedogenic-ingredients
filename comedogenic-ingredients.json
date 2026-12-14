@@ -1,6 +1,7 @@
 {
   "meta": {
-    "version": "2026.12",
+    "version": "2026.12.1",
+    "updated": "2026-12-14",
     "sources": [
       "Fulton JE Jr. Comedogenicity and irritancy of commonly used ingredients in skin care products (J Soc Cosmet Chem, 1989)",
       "Kligman AM & Mills OH. Acne cosmetica (Arch Dermatol, 1972)",
@@ -8,25 +9,6 @@
     ],
     "note": "Ratings follow the 0-5 comedogenic scale (0 = non-comedogenic, 1-2 = low/moderate depending on formula position, 3-5 = high pore-clogging potential). Always evaluated alongside INCI position weighting."
   },
-  "one_percent_markers": [
-    "phenoxyethanol",
-    "sodium benzoate",
-    "potassium sorbate",
-    "ethylhexylglycerin",
-    "caprylyl glycol",
-    "chlorphenesin",
-    "benzyl alcohol",
-    "fragrance",
-    "parfum",
-    "xanthan gum",
-    "carbomer",
-    "disodium edta",
-    "tetrasodium edta",
-    "sodium hyaluronate",
-    "citric acid",
-    "sodium hydroxide",
-    "allantoin"
-  ],
   "ingredients": [
     {
       "inci": "Isopropyl Myristate",
@@ -176,11 +158,12 @@
       "note": "Oleic acid ester with moderate-to-high pore-clogging risk."
     },
     {
-      "inci": "Hexadecyl Alcohol",
+      "inci": "Isocetyl Alcohol",
       "rating": 5,
       "category": "Fatty Alcohols",
       "aliases": [
-        "Isocetyl Alcohol"
+        "Isohexadecyl Alcohol",
+        "2-Hexyldecanol"
       ],
       "note": "Branched fatty alcohol that behaves very differently from mild cetyl alcohol; highly comedogenic."
     },
@@ -344,8 +327,7 @@
         "Shea Butter",
         "Butyrospermum Parkii (Shea) Butter"
       ],
-      "note": "Clinically rated 0-2 depending on refinement; rich heavy shea butter can feel occlusive and congest oily or clog-prone skin at higher concentrations.",
-      "barrier_friendly": true
+      "note": "Clinically rated 0-2 depending on refinement; rich heavy shea butter can feel occlusive and congest oily or clog-prone skin at higher concentrations."
     },
     {
       "inci": "Vitis Vinifera Seed Oil",
@@ -367,8 +349,7 @@
         "Sunflower Oil",
         "Helianthus Annuus (Sunflower) Seed Oil"
       ],
-      "note": "Very low comedogenicity (0-1/5); widely used in acne-safe moisturizers.",
-      "barrier_friendly": true
+      "note": "Very low comedogenicity (0-1/5); widely used in acne-safe moisturizers."
     },
     {
       "inci": "Argania Spinosa Kernel Oil",
@@ -446,8 +427,7 @@
       "aliases": [
         "Octadecanoic Acid"
       ],
-      "note": "Widely used cream stabilizer and emollient fatty acid (2/5); barrier-supportive at lower levels, heavier as a primary base lipid.",
-      "barrier_friendly": true
+      "note": "Widely used cream stabilizer and emollient fatty acid (2/5); barrier-supportive at lower levels, heavier as a primary base lipid."
     },
     {
       "inci": "Oleic Acid",
@@ -475,8 +455,7 @@
         "MCT Oil",
         "Caprylic Capric Triglyceride"
       ],
-      "note": "Very common lightweight emollient (1/5). Tolerated by most people; only extreme acne-prone individuals avoid it.",
-      "barrier_friendly": true
+      "note": "Very common lightweight emollient (1/5). Tolerated by most people; only extreme acne-prone individuals avoid it."
     },
     {
       "inci": "Myristyl Lactate",
@@ -529,8 +508,7 @@
       "aliases": [
         "Glyceryl Monostearate"
       ],
-      "note": "Mild non-ionic cream emulsifier (1-2/5); generally well tolerated unless combined with heavy occlusive oils.",
-      "barrier_friendly": true
+      "note": "Mild non-ionic cream emulsifier (1-2/5); generally well tolerated unless combined with heavy occlusive oils."
     },
     {
       "inci": "Glyceryl-3-Diisostearate",
@@ -621,8 +599,7 @@
       "rating": 2,
       "category": "Emulsifiers & Surfactants",
       "aliases": [],
-      "note": "Rated 2/5 alone, though historically flagged when combined with Cetearyl Alcohol in rich creams (still tolerated by many in modern CeraVe-style emulsions).",
-      "barrier_friendly": true
+      "note": "Rated 2/5 alone, though historically flagged when combined with Cetearyl Alcohol in rich creams (still tolerated by many in modern CeraVe-style emulsions)."
     },
     {
       "inci": "Cetyl Alcohol",
@@ -630,10 +607,10 @@
       "category": "Fatty Alcohols",
       "aliases": [
         "Hexadecanol",
+        "Hexadecyl Alcohol",
         "Palmityl Alcohol"
       ],
-      "note": "Gentle, non-drying fatty alcohol used for barrier support (2/5). Flagged by strict brand blacklists, yet well-tolerated by most acne-prone skin unless heavily layered.",
-      "barrier_friendly": true
+      "note": "Gentle, non-drying fatty alcohol used for barrier support (2/5). Flagged by strict brand blacklists, yet well-tolerated by most acne-prone skin unless heavily layered."
     },
     {
       "inci": "Cetearyl Alcohol",
@@ -642,8 +619,7 @@
       "aliases": [
         "Cetostearyl Alcohol"
       ],
-      "note": "Gentle barrier-supporting blend of cetyl and stearyl alcohols (2/5). Well tolerated by most skin types; only severely clog-prone users need to monitor high concentrations.",
-      "barrier_friendly": true
+      "note": "Gentle barrier-supporting blend of cetyl and stearyl alcohols (2/5). Well tolerated by most skin types; only severely clog-prone users need to monitor high concentrations."
     },
     {
       "inci": "Stearyl Alcohol",
@@ -652,8 +628,7 @@
       "aliases": [
         "Octadecanol"
       ],
-      "note": "Mild emollient thickener (2/5); generally barrier-safe for most users.",
-      "barrier_friendly": true
+      "note": "Mild emollient thickener (2/5); generally barrier-safe for most users."
     },
     {
       "inci": "Behenyl Alcohol",
@@ -662,8 +637,7 @@
       "aliases": [
         "Docosanol"
       ],
-      "note": "Very mild fatty alcohol thickener (0-1/5).",
-      "barrier_friendly": true
+      "note": "Very mild fatty alcohol thickener (0-1/5)."
     },
     {
       "inci": "Lanolin",
@@ -793,8 +767,7 @@
       "aliases": [
         "Polydimethylsiloxane"
       ],
-      "note": "Breathable silicone (1/5). Despite internet myths, clinical tests show dimethicone is largely non-comedogenic for most skin types.",
-      "barrier_friendly": true
+      "note": "Breathable silicone (1/5). Despite internet myths, clinical tests show dimethicone is largely non-comedogenic for most skin types."
     },
     {
       "inci": "Cyclopentasiloxane",
@@ -803,8 +776,7 @@
       "aliases": [
         "Cyclomethicone"
       ],
-      "note": "Volatile silicone that evaporates cleanly; non-comedogenic (0/5).",
-      "barrier_friendly": true
+      "note": "Volatile silicone that evaporates cleanly; non-comedogenic (0/5)."
     },
     {
       "inci": "Petrolatum",
@@ -814,8 +786,7 @@
         "Petroleum Jelly",
         "Vaseline"
       ],
-      "note": "Too large to enter pores (0/5); non-comedogenic on clean skin, though avoid trapping dirty sweat underneath.",
-      "barrier_friendly": true
+      "note": "Too large to enter pores (0/5); non-comedogenic on clean skin, though avoid trapping dirty sweat underneath."
     },
     {
       "inci": "Mineral Oil",
@@ -824,8 +795,7 @@
       "aliases": [
         "Paraffinum Liquidum"
       ],
-      "note": "Cosmetic-grade purified mineral oil is clinically non-comedogenic (0/5).",
-      "barrier_friendly": true
+      "note": "Cosmetic-grade purified mineral oil is clinically non-comedogenic (0/5)."
     },
     {
       "inci": "Squalane",
@@ -835,8 +805,7 @@
         "Olive Squalane",
         "Sugarcane Squalane"
       ],
-      "note": "Ultra-safe, skin-identical saturated lipid (0/5); safe for both regular acne and fungal acne.",
-      "barrier_friendly": true
+      "note": "Ultra-safe, skin-identical saturated lipid (0/5); safe for both regular acne and fungal acne."
     },
     {
       "inci": "Squalene",
@@ -853,8 +822,7 @@
         "Glycerine",
         "Glycerol"
       ],
-      "note": "Gold-standard humectant (0/5); completely non-comedogenic.",
-      "barrier_friendly": true
+      "note": "Gold-standard humectant (0/5); completely non-comedogenic."
     },
     {
       "inci": "Niacinamide",
@@ -864,8 +832,7 @@
         "Vitamin B3",
         "Nicotinamide"
       ],
-      "note": "Non-comedogenic (0/5); helps regulate sebum and calm acne-prone skin.",
-      "barrier_friendly": true
+      "note": "Non-comedogenic (0/5); helps regulate sebum and calm acne-prone skin."
     },
     {
       "inci": "Hyaluronic Acid",
@@ -875,8 +842,7 @@
         "Sodium Hyaluronate",
         "Hydrolyzed Hyaluronic Acid"
       ],
-      "note": "Water-binding humectant (0/5); completely pore-safe.",
-      "barrier_friendly": true
+      "note": "Water-binding humectant (0/5); completely pore-safe."
     },
     {
       "inci": "Bismuth Oxychloride",
@@ -899,8 +865,7 @@
       "rating": 0,
       "category": "UV Filters",
       "aliases": [],
-      "note": "Mineral sunscreen filter (0/5); soothing and non-comedogenic.",
-      "barrier_friendly": true
+      "note": "Mineral sunscreen filter (0/5); soothing and non-comedogenic."
     },
     {
       "inci": "Titanium Dioxide",
@@ -909,8 +874,7 @@
       "aliases": [
         "CI 77891"
       ],
-      "note": "Mineral UV filter and pigment (0/5).",
-      "barrier_friendly": true
+      "note": "Mineral UV filter and pigment (0/5)."
     },
     {
       "inci": "Avobenzone",
@@ -995,8 +959,7 @@
       "aliases": [
         "1,3-Butylene Glycol"
       ],
-      "note": "Ubiquitous lightweight solvent (1/5); safe for virtually all skin types.",
-      "barrier_friendly": true
+      "note": "Ubiquitous lightweight solvent (1/5); safe for virtually all skin types."
     },
     {
       "inci": "Propylene Glycol",
@@ -1160,8 +1123,7 @@
         "Alpha-Tocopherol",
         "Mixed Tocopherols"
       ],
-      "note": "Antioxidant rated 2/5 at 100% purity, but almost always used below 0.5% to keep formulas fresh—rarely clogs pores at the bottom of a list.",
-      "barrier_friendly": true
+      "note": "Antioxidant rated 2/5 at 100% purity, but almost always used below 0.5% to keep formulas fresh—rarely clogs pores at the bottom of a list."
     },
     {
       "inci": "Ascorbyl Palmitate",
@@ -1257,24 +1219,21 @@
         "Ceramide NS",
         "Ceramide NG"
       ],
-      "note": "Skin-identical barrier lipid (0/5); excellent for acne-prone skin.",
-      "barrier_friendly": true
+      "note": "Skin-identical barrier lipid (0/5); excellent for acne-prone skin."
     },
     {
       "inci": "Cholesterol",
       "rating": 0,
       "category": "Barrier Lipids",
       "aliases": [],
-      "note": "Essential stratum corneum barrier lipid (0/5).",
-      "barrier_friendly": true
+      "note": "Essential stratum corneum barrier lipid (0/5)."
     },
     {
       "inci": "Phytosphingosine",
       "rating": 0,
       "category": "Barrier Lipids",
       "aliases": [],
-      "note": "Antimicrobial ceramide precursor (0/5); great for acne-prone skin.",
-      "barrier_friendly": true
+      "note": "Antimicrobial ceramide precursor (0/5); great for acne-prone skin."
     },
     {
       "inci": "Panthenol",
@@ -1284,8 +1243,7 @@
         "Pro-Vitamin B5",
         "D-Panthenol"
       ],
-      "note": "Soothing humectant (0/5); completely pore-safe.",
-      "barrier_friendly": true
+      "note": "Soothing humectant (0/5); completely pore-safe."
     },
     {
       "inci": "Centella Asiatica Extract",
@@ -1298,16 +1256,14 @@
         "Asiatic Acid",
         "Madecassic Acid"
       ],
-      "note": "Calming anti-inflammatory botanical (0/5).",
-      "barrier_friendly": true
+      "note": "Calming anti-inflammatory botanical (0/5)."
     },
     {
       "inci": "Azelaic Acid",
       "rating": 0,
       "category": "Actives",
       "aliases": [],
-      "note": "Acne-fighting and redness-calming acid (0/5); also pregnancy-safe.",
-      "barrier_friendly": true
+      "note": "Acne-fighting and redness-calming acid (0/5); also pregnancy-safe."
     },
     {
       "inci": "Salicylic Acid",
@@ -1316,16 +1272,14 @@
       "aliases": [
         "BHA"
       ],
-      "note": "Oil-soluble pore-clearing beta hydroxy acid (0/5).",
-      "barrier_friendly": true
+      "note": "Oil-soluble pore-clearing beta hydroxy acid (0/5)."
     },
     {
       "inci": "Benzoyl Peroxide",
       "rating": 0,
       "category": "Actives",
       "aliases": [],
-      "note": "Antibacterial acne treatment (0/5).",
-      "barrier_friendly": true
+      "note": "Antibacterial acne treatment (0/5)."
     },
     {
       "inci": "Adapalene",
@@ -1364,16 +1318,14 @@
       "aliases": [
         "Hydroxyethyl Urea"
       ],
-      "note": "Keratolytic humectant (0/5); fungal-acne safe too.",
-      "barrier_friendly": true
+      "note": "Keratolytic humectant (0/5); fungal-acne safe too."
     },
     {
       "inci": "Allantoin",
       "rating": 0,
       "category": "Soothing Botanicals",
       "aliases": [],
-      "note": "Gentle skin protectant (0/5).",
-      "barrier_friendly": true
+      "note": "Gentle skin protectant (0/5)."
     },
     {
       "inci": "Bisabolol",
@@ -1896,8 +1848,7 @@
       "rating": 1,
       "category": "Emulsifiers & Surfactants",
       "aliases": [],
-      "note": "Mild cream emulsifier (1/5) for regular acne; avoid if fungal acne prone.",
-      "barrier_friendly": true
+      "note": "Mild cream emulsifier (1/5) for regular acne; avoid if fungal acne prone."
     },
     {
       "inci": "Polyglyceryl-2 Diisostearate",
@@ -1991,8 +1942,7 @@
         "Eau",
         "Purified Water"
       ],
-      "note": "Universal solvent base (0/5); completely non-comedogenic.",
-      "barrier_friendly": true
+      "note": "Universal solvent base (0/5); completely non-comedogenic."
     },
     {
       "inci": "Pentylene Glycol",
@@ -2001,8 +1951,7 @@
       "aliases": [
         "1,2-Pentanediol"
       ],
-      "note": "Gentle humectant and preservative booster (0/5).",
-      "barrier_friendly": true
+      "note": "Gentle humectant and preservative booster (0/5)."
     },
     {
       "inci": "1,2-Hexanediol",
@@ -2011,40 +1960,35 @@
       "aliases": [
         "Hexanediol"
       ],
-      "note": "Modern gentle solvent and preservative booster (0/5); safe for acne and fungal acne.",
-      "barrier_friendly": true
+      "note": "Modern gentle solvent and preservative booster (0/5); safe for acne and fungal acne."
     },
     {
       "inci": "Ethylhexylglycerin",
       "rating": 0,
       "category": "Preservatives",
       "aliases": [],
-      "note": "Mild skin-conditioning preservative booster (0/5).",
-      "barrier_friendly": true
+      "note": "Mild skin-conditioning preservative booster (0/5)."
     },
     {
       "inci": "Phenoxyethanol",
       "rating": 0,
       "category": "Preservatives",
       "aliases": [],
-      "note": "Standard gentle preservative typically used at <=1% (0/5).",
-      "barrier_friendly": true
+      "note": "Standard gentle preservative typically used at <=1% (0/5)."
     },
     {
       "inci": "Caprylyl Glycol",
       "rating": 0,
       "category": "Humectants",
       "aliases": [],
-      "note": "Humectant and antimicrobial booster (0/5).",
-      "barrier_friendly": true
+      "note": "Humectant and antimicrobial booster (0/5)."
     },
     {
       "inci": "Xanthan Gum",
       "rating": 0,
       "category": "Polymers",
       "aliases": [],
-      "note": "Plant-fermented gel thickener (0/5); completely pore-safe.",
-      "barrier_friendly": true
+      "note": "Plant-fermented gel thickener (0/5); completely pore-safe."
     },
     {
       "inci": "Disodium EDTA",
@@ -2062,24 +2006,21 @@
       "aliases": [
         "Vitamin E Acetate"
       ],
-      "note": "More stable Vitamin E ester (0-1/5); generally very safe in trace antioxidant amounts.",
-      "barrier_friendly": true
+      "note": "More stable Vitamin E ester (0-1/5); generally very safe in trace antioxidant amounts."
     },
     {
       "inci": "Ferulic Acid",
       "rating": 0,
       "category": "Antioxidants",
       "aliases": [],
-      "note": "Plant antioxidant that stabilizes Vitamin C (0/5).",
-      "barrier_friendly": true
+      "note": "Plant antioxidant that stabilizes Vitamin C (0/5)."
     },
     {
       "inci": "Ectoin",
       "rating": 0,
       "category": "Soothing Botanicals",
       "aliases": [],
-      "note": "Barrier-protecting extremolyte molecule (0/5).",
-      "barrier_friendly": true
+      "note": "Barrier-protecting extremolyte molecule (0/5)."
     },
     {
       "inci": "Beta-Glucan",
@@ -2088,16 +2029,14 @@
       "aliases": [
         "Oat Beta-Glucan"
       ],
-      "note": "Calming humectant polysaccharide (0/5).",
-      "barrier_friendly": true
+      "note": "Calming humectant polysaccharide (0/5)."
     },
     {
       "inci": "Tranexamic Acid",
       "rating": 0,
       "category": "Actives",
       "aliases": [],
-      "note": "Brightening active for post-acne marks (0/5).",
-      "barrier_friendly": true
+      "note": "Brightening active for post-acne marks (0/5)."
     },
     {
       "inci": "Diisopropyl Sebacate",
@@ -2127,32 +2066,28 @@
       "rating": 1,
       "category": "Emulsifiers & Surfactants",
       "aliases": [],
-      "note": "Olive-derived liquid-crystal emulsifier (0-1/5 for standard acne; note it triggers fungal acne).",
-      "barrier_friendly": true
+      "note": "Olive-derived liquid-crystal emulsifier (0-1/5 for standard acne; note it triggers fungal acne)."
     },
     {
       "inci": "Sorbitan Olivate",
       "rating": 1,
       "category": "Emulsifiers & Surfactants",
       "aliases": [],
-      "note": "Olive-derived co-emulsifier paired with Cetearyl Olivate (0-1/5 for standard acne; fungal acne trigger).",
-      "barrier_friendly": true
+      "note": "Olive-derived co-emulsifier paired with Cetearyl Olivate (0-1/5 for standard acne; fungal acne trigger)."
     },
     {
       "inci": "Hydrogenated Polydecene",
       "rating": 0,
       "category": "Safe Emollients",
       "aliases": [],
-      "note": "Lightweight non-comedogenic hydrocarbon emollient (0/5).",
-      "barrier_friendly": true
+      "note": "Lightweight non-comedogenic hydrocarbon emollient (0/5)."
     },
     {
       "inci": "Dimethiconol",
       "rating": 1,
       "category": "Silicones",
       "aliases": [],
-      "note": "High-molecular-weight silicone polymer; low pore-clogging risk (0-1/5).",
-      "barrier_friendly": true
+      "note": "High-molecular-weight silicone polymer; low pore-clogging risk (0-1/5)."
     },
     {
       "inci": "Polymethylsilsesquioxane",
@@ -2250,8 +2185,7 @@
       "aliases": [
         "Snail Mucin"
       ],
-      "note": "Hydrating glycoprotein filtrate; non-comedogenic (0/5).",
-      "barrier_friendly": true
+      "note": "Hydrating glycoprotein filtrate; non-comedogenic (0/5)."
     },
     {
       "inci": "Bakuchiol",
