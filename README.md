@@ -92,4 +92,6 @@ Corrections are welcome, especially where a rating is contested in the literatur
 
 ## License
 
-CC BY 4.0 — see [LICENSE](LICENSE). Attribution is required: credit *ClearPoreCheck* and link to https://clearporecheck.com/pore-clogging-ingredients-list/ (or this repository) wherever the dataset or a derived table is published.
+CC BY 4.0 — see [LICENSE](LICENSE) for the full legal text. Attribution is required: credit *ClearPoreCheck* and link to https://clearporecheck.com/pore-clogging-ingredients-list/ (or this repository) wherever the dataset or a derived table is published.
+
+Versions published before 2026-12-14 were released under the MIT License.
