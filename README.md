@@ -1,5 +1,9 @@
 # Comedogenic Ingredients Dataset (0–5 Scale)
 
+<picture>
+  <img src="cover.png" alt="Comedogenic Ingredients Dataset — 261 INCI rows on a 0–5 scale, open dataset under CC BY 4.0" width="564">
+</picture>
+
 A machine-readable list of **261 cosmetic ingredients** with their comedogenic rating on the classic 0–5 scale, the INCI name, common aliases, an ingredient category, and a short note explaining the rating.
 
 Maintained as the rule base behind the [ClearPoreCheck Pore-Clogging Ingredients List](https://clearporecheck.com/pore-clogging-ingredients-list/) — a free, brand-independent 0–5 comedogenic checker that weights every rating by INCI position.
